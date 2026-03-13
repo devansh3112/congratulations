@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinematic Message Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="video1-container" class="scene active">
+        <!-- Video 1: Autoplay, no controls, cinematic scene -->
+        <video id="video1" src="final_video.mp4" playsinline muted autoplay></video>
+        
+        <div id="overlay1" class="overlay hidden">
+            <div class="message-box">
+                <p class="main-msg">Congratulations for yesterday’s match.</p>
+                <h1 class="highlight-msg">GO WIN IT ALL! <span class="emoji">🏏</span></h1>
+                <button id="continue-btn" class="btn">Continue</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="video2-container" class="scene hidden">
+        <!-- Video 2: Loop constantly in the background -->
+        <video id="video2" src="cheers.mp4" loop playsinline muted></video>
+        
+        <div id="overlay2" class="overlay">
+            <div class="message-box">
+                <h1 class="highlight-msg">ALL THE BEST<br>FOR TODAY’S MATCH!</h1>
+                <button id="play-again-btn" class="btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
